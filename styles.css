@@ -1,0 +1,140 @@
+/* Reset & base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+/* App card */
+.todo-app {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.todo-app h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input row */
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+#input-box {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: #f1f1f1;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#input-box:focus {
+    background: #e0e7ff;
+}
+
+/* Add button */
+button {
+    padding: 12px 20px;
+    border: none;
+    background: #667eea;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+}
+
+/* Task list */
+ul {
+    list-style: none;
+}
+
+/* Task item */
+ul li {
+    padding: 12px 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    position: relative;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+ul li:hover {
+    background: #eef2ff;
+}
+
+/* Checked task */
+ul li.checked {
+    text-decoration: line-through;
+    color: #888;
+    background: #e0e7ff;
+}
+
+/* Delete button (X) */
+ul li span {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 20px;
+    color: #999;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#input-box::placeholder {
+    color: #aaa;
+}
+
+/* Delete hover */
+ul li span:hover {
+    color: red;
+    transform: scale(1.2);
+}
+
+ul li {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
